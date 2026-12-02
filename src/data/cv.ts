@@ -151,7 +151,7 @@ export const volunteering = [
 		time: 'January 2022 - July 2022',
 		title: 'SAMBa Conference Organiser',
 		description: `
-		I was part of the organising committee for the 6th Annual SAMBa Conference held at the University of Bath on July 5th and 6th 2022. This is the annual conference for the SAMBa CDT, which is organised by a group of second year SAMBa students each year.
+		I was part of the organising committee for the   This is the annual conference for the SAMBa CDT, which is organised by a group of second year SAMBa students each year.
         This was an invaluable experience which I learnt a lot from. My favourite achievements from this undertaking were:
 		<br>
 	        <ul>
